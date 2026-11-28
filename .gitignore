@@ -1,0 +1,17 @@
+# deps / build
+node_modules/
+dist/
+*.tsbuildinfo
+.expo/
+android/
+ios/
+*.apk
+*.aab
+# python
+__pycache__/
+*.pyc
+.venv/
+# env / os
+.env
+.env.*
+.DS_Store

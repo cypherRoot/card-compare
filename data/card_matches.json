@@ -1,0 +1,8 @@
+{
+  "_note": "Hand-made links from our card id to a cardadvisor cardKey, for names the automatic match misses. Use null to block a wrong automatic match.",
+  "hdfc:infinia-metal-edition": "hdfc-infinia",
+  "icici:emeralde-credit-card": "icici-emeralde",
+  "icici:emirates-emeralde-credit-card": "icici-emirates-emeralde",
+  "icici:emirates-sapphiro": "icici-emirates-sapphiro",
+  "axis:miles-more-credit-card": "axis-miles-more"
+}
