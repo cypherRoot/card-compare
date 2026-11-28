@@ -53,6 +53,17 @@
       ]
     ],
     "scheme": "cardcompare",
-    "backgroundColor": "#0B0B0E"
+    "backgroundColor": "#0B0B0E",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "ae7c50f7-45cb-46c5-ae30-0ccbbb603277"
+      }
+    },
+    "owner": "cypherroot"
   }
 }
