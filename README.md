@@ -95,3 +95,15 @@ site) and page parsing (JSON-LD + text split by heading).
   selector needs updating.
 - Extra source to consider: cardadvisor.in publishes CC BY 4.0 datasets
   (card facts, point valuations, transfer partners) — credit them if used.
+
+## Mobile app (React Native / Expo)
+
+`mobile/` is a native port of the web app (Expo SDK 58, Expo Router, Reanimated,
+three.js on expo-gl, Skia-drawn card faces). It reads the same `data/cards.app.json`.
+
+```bash
+cd mobile
+npm install
+npx expo run:android          # local dev build (needs Android SDK)
+npm run build:apk             # cloud APK via EAS (profile "preview")
+```
